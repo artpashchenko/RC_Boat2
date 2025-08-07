@@ -1,0 +1,9 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #e0f7fa;
+}
+button {
+  cursor: pointer;
+}
